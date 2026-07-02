@@ -1,0 +1,73 @@
+@font-face {
+    font-family: "Figtree";
+    src: url("assets\fonts\Inter-VariableFont_slnt,wght.ttf") format("truetype");
+    font-weight: 100 900;
+}
+
+body{
+    margin : 0;
+}
+main{
+    font-family: "Figtree", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: hsl(0, 0%, 8%);
+}
+
+.card{
+    background-color: hsl(0, 0%, 12%);
+    border-radius: 1rem;
+    padding: 2rem;
+    text-align: center;
+    width: 100%;
+    max-width: 320px;
+    margin: 4rem;
+}
+
+.card img{
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    margin-bottom: 1rem;
+}
+
+span{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: hsl(0, 0%, 80%);
+    margin-bottom: 0.5rem;
+    background-color: hsl(0, 0%, 20%);
+    border-radius: 0.5rem;
+    height: 3rem;
+    font-size: 1.2rem;
+
+}
+span:hover{
+    background-color: hsl(75, 94%, 57%);
+    cursor: pointer;
+    color: hsl(0, 0%, 0%);
+}
+
+.user-profile__name{
+    color:hsl(0, 0%, 100%);
+    font-size: 2.0rem;
+    margin : 0; 
+}
+
+.user-profile__location{
+    color:hsl(75, 94%, 57%);
+    font-size: 1.2rem;
+    margin : 0; 
+    margin-top: 0.5rem;
+}
+
+.user-profile__bio{
+    color:hsl(0, 0%, 80%);
+    font-size: 1.0rem;
+    margin-bottom: 1rem;
+
+}
